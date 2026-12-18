@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.5.0",
-    "generatedAt": "2026-12-18T06:35:25.801560199Z",
+    "version": "1.6.0",
+    "generatedAt": "2026-12-18T06:36:46.355786641Z",
     "templateType": "trip_j",
     "propertyId": "0b7b84ff-65dd-495d-ab86-70ebab7f2f46",
     "homepageId": "01a22f48-6beb-7511-9258-e0b7dec4d454"
@@ -4003,8 +4003,8 @@
                 "title": "오시는 길",
                 "images": [
                   {
-                    "id": "01a22f4a-1584-7c02-915c-2af563cfd4da",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a22f48-6beb-7511-9258-e0b7dec4d454/directions_hero/1796089614498-avam4y1jy4.jpg",
+                    "id": "01a287dd-cde7-75e3-87ba-1c08c611f399",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a22f48-6beb-7511-9258-e0b7dec4d454/directions_hero/1797575789806-u1kpf5bp4b.jpg",
                     "sortOrder": 0,
                     "description": "",
                     "isSelected": true,
