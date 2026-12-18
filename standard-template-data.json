@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.8.0",
-    "generatedAt": "2026-12-18T06:40:58.603911781Z",
+    "version": "1.9.0",
+    "generatedAt": "2026-12-18T06:41:48.718748140Z",
     "templateType": "trip_j",
     "propertyId": "0b7b84ff-65dd-495d-ab86-70ebab7f2f46",
     "homepageId": "01a22f48-6beb-7511-9258-e0b7dec4d454"
@@ -4874,7 +4874,10 @@
           "koSub": null,
           "enMain": null
         },
-        "color": null
+        "color": {
+          "primary": "#F2F2F2",
+          "secondary": "#C1913E"
+        }
       },
       "property": {
         "name": "보령 오즈캠핑 글램핑 펜션",
